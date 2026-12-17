@@ -129,7 +129,7 @@ def ellipse_paths(cx, cy, rx, ry, deg):
 
 
 def satellite(tag, name, color, station):
-    label = text(10, -8, tspan(tag + " ", color) + tspan(name, DIM, 400), 9.5, color, 700, ls=1, raw=True)
+    label = text(0, -12, tspan(tag + " ", color) + tspan(name, DIM, 400), 9, color, 700, anchor="middle", ls=.5, raw=True)
     if station:
         body = (
             f'<rect x="-14" y="-2.5" width="8" height="5" fill="none" stroke="{color}" stroke-width="1"/>'
@@ -200,7 +200,7 @@ def header():
         '<animateTransform attributeName="transform" type="translate" from="0 0" to="400 0" dur="0.9s" begin="0.3s" fill="freeze"/></line>'
     )
     b.append(
-        text(40, 182, "SOFTWARE ENGINEER  ·  FLUTTER DEVELOPER", 12, AMBER, 600, ls=2.2,
+        text(40, 182, "SOFTWARE ENGINEER  ·  AGENTIC AI", 12, AMBER, 600, ls=2.2,
              extra='opacity="0"').replace(
             "</text>", '<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1s" fill="freeze"/></text>')
     )
@@ -212,9 +212,9 @@ def header():
     # boot log
     log = [
         ("uplink", "established", "OK", GREEN),
-        ("station", "CampusLink", "ACTIVE", AMBER),
-        ("frontend crew", "just me", "OK", GREEN),
-        ("telemetry", "nominal", "OK", GREEN),
+        ("station", "DRDO / ISSA", "IN ORBIT", AMBER),
+        ("past mission", "CampusLink", "COMPLETE", GREEN),
+        ("frontend crew", "team-based", "OK", GREEN),
         ("cleared to ship", "always", "GO", BLUE),
     ]
     for i, (key, val, tag, color) in enumerate(log):
@@ -245,15 +245,16 @@ def header():
     for (x, y, dx, dy) in [(478, 48, 1, 1), (882, 48, -1, 1), (478, 368, 1, -1), (882, 368, -1, -1)]:
         b.append(f'<path d="M{x},{y + 14 * dy} L{x},{y} L{x + 14 * dx},{y}" fill="none" stroke="{FAINT}" stroke-width="1.5"/>')
     b.append(text(494, 66, "ORBITAL VIEW", 9.5, DIM, ls=2))
-    b.append(text(866, 66, "4 OBJECTS TRACKED", 9.5, DIM, anchor="end", ls=2))
+    b.append(text(866, 66, "5 OBJECTS TRACKED", 9.5, DIM, anchor="end", ls=2))
     b.append(text(494, 358, "TILT -14°  ·  EPOCH: NOW", 9, MUTE, ls=1.5))
 
-    cx, cy, tilt = 680, 214, -14
+    cx, cy, tilt = 674, 214, -14
     orbits = [
-        ("CAMPUSLINK", "ACTIVE", 84, 27, 13, AMBER, -2, True),
-        ("M-01", "SHELL", 118, 38, 19, BLUE, -11, False),
-        ("M-02", "AGENTS", 154, 50, 26, GREEN, -4, False),
-        ("M-03", "COACH", 190, 61, 34, VIOLET, -21, False),
+        ("M-00", "DRDO", 74, 26, 13, AMBER, -2, True),
+        ("M-01", "AGENTS", 98, 34, 19, GREEN, -11, False),
+        ("M-02", "MERCURY", 122, 42, 26, BLUE, -4, False),
+        ("M-03", "CAMPUSLINK", 146, 51, 31, CYAN, -21, False),
+        ("M-04", "JUPITER", 170, 60, 38, VIOLET, -28, False),
     ]
 
     b.append(
@@ -309,10 +310,10 @@ def header():
     b.append(f'<rect y="376" width="{W}" height="44" fill="{PANEL}"/><line x1="0" y1="376" x2="{W}" y2="376" stroke="{EDGE}"/>')
     segs = [
         ("STATUS", "NOMINAL", GREEN),
-        ("ACTIVE MISSION", "CAMPUSLINK", AMBER),
-        ("PAYLOAD", "FLUTTER · DART · BLOC · C++ · PYTHON", TEXT),
+        ("ACTIVE MISSION", "DRDO / ISSA", AMBER),
+        ("PAYLOAD", "PYTHON · LANGGRAPH · C/C++ · DART · FLUTTER", TEXT),
         ("LAST DEPLOY", "MULTI-AGENT RESEARCH ASSISTANT", GREEN),
-        ("FRONTEND CREW", "1", TEXT),
+        ("CAMPUSLINK", "MISSION COMPLETE", GREEN),
         ("LAUNCH WINDOW", "OPEN", BLUE),
     ]
     one, n = "", 0
@@ -336,11 +337,10 @@ def header():
 
     return svg(
         W, H,
-        "Gaurav. Software engineer, Flutter developer.",
-        "Animated mission-control console. A boot log comes online for callsign Gaurav: station CampusLink "
-        "active, frontend crew of one, cleared to ship. An orbital view tracks CampusLink and three launched "
-        "missions: a Unix shell, a multi-agent research assistant and an AI fitness coach. A telemetry ticker "
-        "lists the payload: Flutter, Dart, BLoC, C++, Python.",
+        "Gaurav. Software engineer, agentic AI.",
+        "Animated mission-control console. DRDO / ISSA is in orbit, CampusLink is complete, and frontend work "
+        "was team-based. The orbital view tracks DRDO, a multi-agent research assistant, Mercury, CampusLink "
+        "and Jupiter. The telemetry ticker lists Python, LangGraph, C/C++, Dart and Flutter.",
         "\n".join(b), "\n".join(defs),
     )
 
@@ -515,11 +515,11 @@ def payload():
         f'<line x1="46" y1="194" x2="854" y2="194" stroke="{FAINT}" stroke-dasharray="3 6"/>',
     ]
     mods = [
-        ("MOD-01", "FLUTTER", "every screen I ship", "PRIMARY", BLUE, 208),
-        ("MOD-02", "DART", "runs the primary", "ONLINE", CYAN, 138),
-        ("MOD-03", "BLOC", "state, predictable", "ONLINE", VIOLET, 138),
-        ("MOD-04", "C++", "systems. the shell", "ONLINE", AMBER, 138),
-        ("MOD-05", "PYTHON", "agents and ai", "ONLINE", GREEN, 138),
+        ("MOD-01", "PYTHON", "agents and AI", "PRIMARY", GREEN, 200),
+        ("MOD-02", "LANGGRAPH", "agent workflows", "ONLINE", VIOLET, 160),
+        ("MOD-03", "C/C++", "systems & shell", "ONLINE", AMBER, 132),
+        ("MOD-04", "DART", "app logic", "ONLINE", CYAN, 132),
+        ("MOD-05", "FLUTTER", "mobile UI", "ONLINE", BLUE, 136),
     ]
     x = 46
     for i, (mid, name, role, status, color, w) in enumerate(mods):
@@ -550,10 +550,10 @@ def payload():
     )
     return svg(
         W, H,
-        "Payload: Flutter, Dart, BLoC, C++, Python",
-        "A payload bay with five modules docking one after another. Flutter is the primary module, every screen "
-        "I ship. Dart runs it. BLoC keeps state predictable. C++ for systems work like the shell. Python for "
-        "agents and AI.",
+        "Payload: Python, LangGraph, C/C++, Dart, Flutter",
+        "A payload bay with five modules docking one after another. Python is primary for agents and AI. "
+        "LangGraph supports agent workflows, C/C++ supports systems work, Dart powers app logic and Flutter "
+        "builds mobile interfaces.",
         "\n".join(b), "\n".join(defs),
     )
 
@@ -603,7 +603,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     files = {
         "header.svg": header(),
-        "rule-missions.svg": rule("01", "ACTIVE MISSIONS", "what's in orbit"),
+        "rule-missions.svg": rule("01", "MISSION LOG", "in orbit & completed"),
         "rule-systems.svg": rule("02", "FLIGHT SYSTEMS", "how I wire a flutter app"),
         "rule-payload.svg": rule("03", "PAYLOAD", "what goes up with me"),
         "rule-comms.svg": rule("04", "COMMS", "channel open"),

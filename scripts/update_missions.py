@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Rebuilds the missions table in README.md from missions.json plus live GitHub repos.
 
-Manual entries come first, then every public, non-fork, non-archived repo in
-creation order, so a new repo always lands at the bottom with the next ID.
+Entries with explicit priority come first (lower numbers first). Unranked
+manual entries and eligible public repos follow in their existing order,
+so new repos still land at the bottom.
 Anything between the MISSIONS markers in README.md is overwritten.
 
     python scripts/update_missions.py
@@ -63,7 +64,7 @@ def build_table(cfg, repos):
 
     rows = []
     for m in cfg.get("manual", []):
-        rows.append((m["name"], m.get("url"), m.get("lang"), m["log"], m.get("status", "LAUNCHED")))
+        rows.append((m.get("priority", 1000), (m["name"], m.get("url"), m.get("lang"), m["log"], m.get("status", "LAUNCHED"))))
 
     live = [
         r for r in repos
@@ -80,20 +81,21 @@ def build_table(cfg, repos):
             status = "DEPLOYED"
         else:
             status = "LAUNCHED"
-        rows.append((
+        rows.append((o.get("priority", 1000), (
             o.get("name", humanize(r["name"])),
             o.get("url", r["html_url"]),
             o.get("lang", r.get("language")),
             o.get("log") or r.get("description") or "Launched. Log pending.",
             status,
-        ))
+        )))
 
     head = (
         "<table>\n  <tr>\n"
         '    <th align="left">ID</th>\n    <th align="left">MISSION</th>\n'
         '    <th align="left">LOG</th>\n    <th align="right">STATUS</th>\n  </tr>'
     )
-    body = "\n".join(row(i, *r) for i, r in enumerate(rows))
+    rows.sort(key=lambda item: item[0])
+    body = "\n".join(row(i, *r) for i, (_, r) in enumerate(rows))
     return f"{head}\n{body}\n</table>"
 
 

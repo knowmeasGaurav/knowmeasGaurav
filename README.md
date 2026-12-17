@@ -5,13 +5,9 @@
   Edit and rebuild with: python scripts/build_svgs.py
 -->
 
-<img src="assets/header.svg" width="100%" alt="Gaurav. Software engineer, Flutter developer. Mission-control console: boot log online, station CampusLink active, frontend crew of one, cleared to ship. Orbit view tracks CampusLink and three launched missions.">
+<img src="assets/header.svg" width="100%" alt="Gaurav. Software engineer, agentic AI. Mission-control console: DRDO / ISSA in orbit, CampusLink mission complete, frontend crew team-based. Orbit view tracks five missions.">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=knowmeasGaurav&label=EYES%20ON%20LAUNCH&color=0d1117&style=flat-square" alt="Eyes on launch: live profile views">
-</p>
-
-<img src="assets/rule-missions.svg" width="100%" alt="01 Active missions">
+<img src="assets/rule-missions.svg" width="100%" alt="01 Mission log">
 
 <!-- MISSIONS:START -->
 <table>
@@ -23,38 +19,32 @@
   </tr>
   <tr>
     <td><code>M-00</code></td>
-    <td><b>CampusLink</b><br><sub>Flutter</sub></td>
-    <td>Sole frontend dev at an early-stage student startup. Every screen goes through me.</td>
-    <td align="right"><code>ACTIVE</code></td>
+    <td><b>DRDO Winter Intern</b><br><sub>ISSA</sub></td>
+    <td>Winter internship at the Institute for Systems Studies and Analyses (DRDO).</td>
+    <td align="right"><code>IN ORBIT</code></td>
   </tr>
   <tr>
     <td><code>M-01</code></td>
-    <td><b>Unix shell</b><br><sub>C++</sub></td>
-    <td>Built from scratch in C++. Bash was taken.</td>
-    <td align="right"><code>LAUNCHED</code></td>
-  </tr>
-  <tr>
-    <td><code>M-02</code></td>
-    <td><b>Fitness tracker + AI coach</b></td>
-    <td>Logs every rep. Judges quietly.</td>
-    <td align="right"><code>LAUNCHED</code></td>
-  </tr>
-  <tr>
-    <td><code>M-03</code></td>
-    <td><a href="https://github.com/knowmeasGaurav/Currency-converter-app"><b>Currency converter app</b></a></td>
-    <td>Launched. Log pending.</td>
-    <td align="right"><code>LAUNCHED</code></td>
-  </tr>
-  <tr>
-    <td><code>M-04</code></td>
     <td><a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant"><b>Multi-agent research assistant</b></a><br><sub>Python</sub></td>
     <td>The agents do the reading. You get the answer.</td>
     <td align="right"><code>DEPLOYED</code></td>
   </tr>
   <tr>
-    <td><code>M-05</code></td>
-    <td><a href="https://github.com/knowmeasGaurav/Weather-app"><b>Weather app</b></a><br><sub>C++</sub></td>
-    <td>Launched. Log pending.</td>
+    <td><code>M-02</code></td>
+    <td><b>Mercury</b><br><sub>C++ · Custom Unix shell</sub></td>
+    <td>A custom Unix shell built from scratch in C++.</td>
+    <td align="right"><code>LAUNCHED</code></td>
+  </tr>
+  <tr>
+    <td><code>M-03</code></td>
+    <td><b>CampusLink</b><br><sub>Flutter</sub></td>
+    <td>Contributed to Flutter frontend development as part of the team at an early-stage student startup.</td>
+    <td align="right"><code>MISSION COMPLETE</code></td>
+  </tr>
+  <tr>
+    <td><code>M-04</code></td>
+    <td><b>Jupiter</b><br><sub>Fitness tracker + AI coach</sub></td>
+    <td>Tracks workouts and provides AI-powered fitness coaching.</td>
     <td align="right"><code>LAUNCHED</code></td>
   </tr>
 </table>
@@ -66,7 +56,7 @@
 
 <img src="assets/rule-payload.svg" width="100%" alt="03 Payload">
 
-<img src="assets/payload.svg" width="100%" alt="Payload bay with five docked modules: Flutter (primary), Dart, BLoC, C++, Python.">
+<img src="assets/payload.svg" width="100%" alt="Payload bay with five docked modules: Python (primary), LangGraph, C/C++, Dart, Flutter.">
 
 <img src="assets/rule-comms.svg" width="100%" alt="04 Comms">
 
@@ -77,15 +67,15 @@
   </tr>
   <tr>
     <td><code>HIRE</code><br><a href="mailto:gaurav56gupta69@gmail.com">gaurav56gupta69@gmail.com</a></td>
-    <td>you need one person to take a Flutter app from empty repo to shipped</td>
+    <td>you need a developer to build AI agents or contribute to software projects</td>
   </tr>
   <tr>
     <td><code>BUILD</code><br><a href="https://www.linkedin.com/in/gauravgupta04-/">linkedin</a></td>
-    <td>your startup needs a frontend that still holds up after launch day</td>
+    <td>you want to collaborate on AI workflows, systems or mobile apps</td>
   </tr>
   <tr>
     <td><code>TALK</code><br><a href="https://github.com/knowmeasGaurav">github</a></td>
-    <td>you want to argue about state management. Bring evidence.</td>
+    <td>you want to talk agents, systems or software architecture. Bring curiosity.</td>
   </tr>
 </table>
 
