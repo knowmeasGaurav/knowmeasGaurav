@@ -19,38 +19,32 @@
   </tr>
   <tr>
     <td><code>M-00</code></td>
-    <td><b>DRDO Winter Intern</b><br><sub>ISSA</sub></td>
-    <td>Winter internship at the Institute for Systems Studies and Analyses (DRDO).</td>
-    <td align="right"><code>IN ORBIT</code></td>
+    <td><b>CampusLink</b><br><sub>Flutter</sub></td>
+    <td>Sole frontend dev at an early-stage student startup. Every screen goes through me.</td>
+    <td align="right"><code>ACTIVE</code></td>
   </tr>
   <tr>
     <td><code>M-01</code></td>
-    <td><a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant"><b>Multi-agent research assistant</b></a><br><sub>Python</sub></td>
-    <td>The agents do the reading. You get the answer.</td>
-    <td align="right"><code>DEPLOYED</code></td>
+    <td><b>Unix shell</b><br><sub>C++</sub></td>
+    <td>Built from scratch in C++. Bash was taken.</td>
+    <td align="right"><code>LAUNCHED</code></td>
   </tr>
   <tr>
     <td><code>M-02</code></td>
-    <td><b>Mercury</b><br><sub>C++ · Custom Unix shell</sub></td>
-    <td>A custom Unix shell built from scratch in C++.</td>
+    <td><b>Fitness tracker + AI coach</b></td>
+    <td>Logs every rep. Judges quietly.</td>
     <td align="right"><code>LAUNCHED</code></td>
   </tr>
   <tr>
     <td><code>M-03</code></td>
-    <td><a href="https://github.com/knowmeasGaurav/Currency-converter-app"><b>Currency converter app</b></a></td>
-    <td>Launched. Log pending.</td>
-    <td align="right"><code>LAUNCHED</code></td>
-  </tr>
-  <tr>
-    <td><code>M-04</code></td>
     <td><a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant"><b>Multi-agent research assistant</b></a><br><sub>Python</sub></td>
     <td>The agents do the reading. You get the answer.</td>
     <td align="right"><code>DEPLOYED</code></td>
   </tr>
   <tr>
-    <td><code>M-05</code></td>
+    <td><code>M-04</code></td>
     <td><a href="https://github.com/knowmeasGaurav/Weather-app"><b>Weather app</b></a><br><sub>C++</sub></td>
-    <td>Launched. Log pending.</td>
+    <td>A simple weather app built with Flutter and a weather API to display real-time weather information. Created as a learning project while exploring Flutter and mobile app development.</td>
     <td align="right"><code>LAUNCHED</code></td>
   </tr>
 </table>
