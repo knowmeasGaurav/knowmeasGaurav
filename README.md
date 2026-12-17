@@ -37,14 +37,20 @@
   </tr>
   <tr>
     <td><code>M-03</code></td>
-    <td><b>CampusLink</b><br><sub>Flutter</sub></td>
-    <td>Contributed to Flutter frontend development as part of the team at an early-stage student startup.</td>
-    <td align="right"><code>MISSION COMPLETE</code></td>
+    <td><a href="https://github.com/knowmeasGaurav/Currency-converter-app"><b>Currency converter app</b></a></td>
+    <td>Launched. Log pending.</td>
+    <td align="right"><code>LAUNCHED</code></td>
   </tr>
   <tr>
     <td><code>M-04</code></td>
-    <td><b>Jupiter</b><br><sub>Fitness tracker + AI coach</sub></td>
-    <td>Tracks workouts and provides AI-powered fitness coaching.</td>
+    <td><a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant"><b>Multi-agent research assistant</b></a><br><sub>Python</sub></td>
+    <td>The agents do the reading. You get the answer.</td>
+    <td align="right"><code>DEPLOYED</code></td>
+  </tr>
+  <tr>
+    <td><code>M-05</code></td>
+    <td><a href="https://github.com/knowmeasGaurav/Weather-app"><b>Weather app</b></a><br><sub>C++</sub></td>
+    <td>Launched. Log pending.</td>
     <td align="right"><code>LAUNCHED</code></td>
   </tr>
 </table>
