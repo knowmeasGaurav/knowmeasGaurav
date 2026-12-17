@@ -504,6 +504,59 @@ def payload():
     )
 
 
+# ---------------------------------------------------------------- compact mission readouts
+
+
+def readout_frame(label, state, color):
+    return [text(28, 28, label, 11, DIM, 700, ls=1.8),
+            f'<circle cx="{860-len(state)*7.0-14}" cy="24" r="3" fill="{color}" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>',
+            text(872, 28, state, 10, color, 700, anchor="end", ls=1),
+            f'<line x1="28" y1="40" x2="872" y2="40" stroke="{EDGE}"/>']
+
+
+def briefing():
+    b = readout_frame("PERSONNEL  //  CURRENT BRIEFING", "PROFILE ONLINE", GREEN)
+    for x, y, label, value, color in [
+        (28, 60, "EDUCATION", "B.Tech / Networking & Security (2024–2028)", BLUE),
+        (470, 60, "BASE", "New Delhi, India", CYAN),
+        (28, 107, "ENGINEERING FOCUS", "Agentic AI / Systems programming", AMBER),
+        (470, 107, "CURRENT STATION", "DRDO / ISSA — Winter Intern", GREEN),
+    ]:
+        b += [f'<rect x="{x}" y="{y-10}" width="402" height="39" rx="4" fill="{PANEL}" stroke="{EDGE}"/>',
+              f'<rect x="{x}" y="{y-10}" width="2" height="39" rx="1" fill="{color}"/>',
+              text(x+11, y+3, label, 9, color, 700, ls=1),
+              text(x+11, y+20, value, 13, TEXT)]
+    return svg(900, 151, "Current briefing", "B.Tech student in Networking & Security (2024–2028), based in New Delhi. Focused on agentic AI and systems programming. Winter intern at DRDO ISSA.", "\n".join(b), GLOW)
+
+
+def mission_note():
+    b = readout_frame("MISSION NOTE  //  RESEARCH ASSISTANT", "PIPELINE / 05 AGENTS", CYAN)
+    b += [text(28, 62, "CORE", 10, VIOLET, 700, ls=1),
+          text(144, 62, "LangGraph-powered research pipeline with shared agent state.", 13, TEXT),
+          text(28, 84, "OPERATIONS", 10, AMBER, 700, ls=1),
+          text(144, 84, "Plan, retrieve sources, verify claims, synthesize, format reports.", 13, TEXT),
+          text(28, 106, "INTERFACES", 10, GREEN, 700, ls=1),
+          text(144, 106, "Streamlit web app / Command-line interface", 13, TEXT)]
+    return svg(900, 126, "Research assistant mission note", "LangGraph-powered five-agent research pipeline with shared state. Plans research, retrieves sources, verifies claims, synthesizes findings and formats reports. Streamlit and CLI interfaces.", "\n".join(b), GLOW)
+
+
+def loadout():
+    b = readout_frame("LOADOUT  //  TECHNICAL MANIFEST", "04 SUBSYSTEMS", GREEN)
+    for i, (label, value, color) in enumerate([
+        ("AI SYSTEMS", "Python · LangGraph · LangChain · LLM APIs", GREEN),
+        ("SYSTEMS", "C / C++", AMBER),
+        ("APPLICATIONS", "Dart · Flutter", BLUE),
+        ("RESEARCH TOOLS", "Streamlit · Gemini API · Tavily", VIOLET),
+    ]):
+        x = 28 + (i%2)*442
+        y = 52 + (i//2)*46
+        b += [f'<rect x="{x}" y="{y}" width="402" height="38" rx="4" fill="{PANEL}" stroke="{EDGE}"/>',
+              f'<circle cx="{x+12}" cy="{y+12}" r="2.6" fill="{color}" filter="url(#glow)"><animate attributeName="opacity" values="1;.45;1" dur="{2.4+i*.35}s" repeatCount="indefinite"/></circle>',
+              text(x+22, y+15, label, 9, color, 700, ls=1),
+              text(x+12, y+30, value, 13, TEXT)]
+    return svg(900, 151, "Technical loadout", "AI systems: Python, LangGraph, LangChain, LLM APIs. Systems: C/C++. Applications: Dart, Flutter. Research tools: Streamlit, Gemini API, Tavily.", "\n".join(b), GLOW)
+
+
 # ---------------------------------------------------------------- footer
 
 
@@ -549,9 +602,12 @@ def main():
     OUT.mkdir(exist_ok=True)
     files = {
         "header.svg": header(),
+        "briefing.svg": briefing(),
+        "mission-note.svg": mission_note(),
+        "loadout.svg": loadout(),
         "rule-missions.svg": rule("01", "MISSION LOG", "professional experience"),
         "rule-projects.svg": rule("02", "ENGINEERING LAB", "selected projects"),
-        "rule-systems.svg": rule("03", "FLIGHT SYSTEMS", "agent architecture"),
+        "rule-systems.svg": rule("03", "FLIGHT SYSTEMS", "how intelligence flows"),
         "rule-payload.svg": rule("04", "PAYLOAD", "technical skills"),
         "rule-telemetry.svg": rule("05", "TELEMETRY", "development activity"),
         "rule-comms.svg": rule("06", "COMMUNICATIONS", "channel open"),

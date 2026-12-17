@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 151" width="900" height="151" role="img" aria-labelledby="t d">
+<title id="t">Technical loadout</title>
+<desc id="d">AI systems: Python, LangGraph, LangChain, LLM APIs. Systems: C/C++. Applications: Dart, Flutter. Research tools: Streamlit, Gemini API, Tavily.</desc>
+<defs>
+<clipPath id="frame"><rect width="900" height="151" rx="12"/></clipPath>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="151" fill="#060A13"/>
+<text x="28" y="28" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="700" fill="#6B7C99" text-anchor="start" letter-spacing="1.8" xml:space="preserve" >LOADOUT  //  TECHNICAL MANIFEST</text>
+<circle cx="755.0" cy="24" r="3" fill="#5EE6A8" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="872" y="28" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="700" fill="#5EE6A8" text-anchor="end" letter-spacing="1" xml:space="preserve" >04 SUBSYSTEMS</text>
+<line x1="28" y1="40" x2="872" y2="40" stroke="#1A2640"/>
+<rect x="28" y="52" width="402" height="38" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<circle cx="40" cy="64" r="2.6" fill="#5EE6A8" filter="url(#glow)"><animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="50" y="67" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#5EE6A8" text-anchor="start" letter-spacing="1" xml:space="preserve" >AI SYSTEMS</text>
+<text x="40" y="82" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >Python · LangGraph · LangChain · LLM APIs</text>
+<rect x="470" y="52" width="402" height="38" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<circle cx="482" cy="64" r="2.6" fill="#F5B94A" filter="url(#glow)"><animate attributeName="opacity" values="1;.45;1" dur="2.75s" repeatCount="indefinite"/></circle>
+<text x="492" y="67" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#F5B94A" text-anchor="start" letter-spacing="1" xml:space="preserve" >SYSTEMS</text>
+<text x="482" y="82" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >C / C++</text>
+<rect x="28" y="98" width="402" height="38" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<circle cx="40" cy="110" r="2.6" fill="#7AA2FF" filter="url(#glow)"><animate attributeName="opacity" values="1;.45;1" dur="3.0999999999999996s" repeatCount="indefinite"/></circle>
+<text x="50" y="113" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#7AA2FF" text-anchor="start" letter-spacing="1" xml:space="preserve" >APPLICATIONS</text>
+<text x="40" y="128" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >Dart · Flutter</text>
+<rect x="470" y="98" width="402" height="38" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<circle cx="482" cy="110" r="2.6" fill="#B69CFF" filter="url(#glow)"><animate attributeName="opacity" values="1;.45;1" dur="3.4499999999999997s" repeatCount="indefinite"/></circle>
+<text x="492" y="113" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#B69CFF" text-anchor="start" letter-spacing="1" xml:space="preserve" >RESEARCH TOOLS</text>
+<text x="482" y="128" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >Streamlit · Gemini API · Tavily</text>
+</g>
+<rect x="0.5" y="0.5" width="899" height="150" rx="12" fill="none" stroke="#1A2640"/>
+</svg>

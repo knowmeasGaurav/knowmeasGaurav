@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 126" width="900" height="126" role="img" aria-labelledby="t d">
+<title id="t">Research assistant mission note</title>
+<desc id="d">LangGraph-powered five-agent research pipeline with shared state. Plans research, retrieves sources, verifies claims, synthesizes findings and formats reports. Streamlit and CLI interfaces.</desc>
+<defs>
+<clipPath id="frame"><rect width="900" height="126" rx="12"/></clipPath>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="126" fill="#060A13"/>
+<text x="28" y="28" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="700" fill="#6B7C99" text-anchor="start" letter-spacing="1.8" xml:space="preserve" >MISSION NOTE  //  RESEARCH ASSISTANT</text>
+<circle cx="706.0" cy="24" r="3" fill="#62D4F0" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="872" y="28" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="700" fill="#62D4F0" text-anchor="end" letter-spacing="1" xml:space="preserve" >PIPELINE / 05 AGENTS</text>
+<line x1="28" y1="40" x2="872" y2="40" stroke="#1A2640"/>
+<text x="28" y="62" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="700" fill="#B69CFF" text-anchor="start" letter-spacing="1" xml:space="preserve" >CORE</text>
+<text x="144" y="62" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >LangGraph-powered research pipeline with shared agent state.</text>
+<text x="28" y="84" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="700" fill="#F5B94A" text-anchor="start" letter-spacing="1" xml:space="preserve" >OPERATIONS</text>
+<text x="144" y="84" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >Plan, retrieve sources, verify claims, synthesize, format reports.</text>
+<text x="28" y="106" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="700" fill="#5EE6A8" text-anchor="start" letter-spacing="1" xml:space="preserve" >INTERFACES</text>
+<text x="144" y="106" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >Streamlit web app / Command-line interface</text>
+</g>
+<rect x="0.5" y="0.5" width="899" height="125" rx="12" fill="none" stroke="#1A2640"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 151" width="900" height="151" role="img" aria-labelledby="t d">
+<title id="t">Current briefing</title>
+<desc id="d">B.Tech student in Networking &amp; Security (2024–2028), based in New Delhi. Focused on agentic AI and systems programming. Winter intern at DRDO ISSA.</desc>
+<defs>
+<clipPath id="frame"><rect width="900" height="151" rx="12"/></clipPath>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="151" fill="#060A13"/>
+<text x="28" y="28" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="700" fill="#6B7C99" text-anchor="start" letter-spacing="1.8" xml:space="preserve" >PERSONNEL  //  CURRENT BRIEFING</text>
+<circle cx="748.0" cy="24" r="3" fill="#5EE6A8" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="872" y="28" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="700" fill="#5EE6A8" text-anchor="end" letter-spacing="1" xml:space="preserve" >PROFILE ONLINE</text>
+<line x1="28" y1="40" x2="872" y2="40" stroke="#1A2640"/>
+<rect x="28" y="50" width="402" height="39" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<rect x="28" y="50" width="2" height="39" rx="1" fill="#7AA2FF"/>
+<text x="39" y="63" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#7AA2FF" text-anchor="start" letter-spacing="1" xml:space="preserve" >EDUCATION</text>
+<text x="39" y="80" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >B.Tech / Networking &amp; Security (2024–2028)</text>
+<rect x="470" y="50" width="402" height="39" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<rect x="470" y="50" width="2" height="39" rx="1" fill="#62D4F0"/>
+<text x="481" y="63" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#62D4F0" text-anchor="start" letter-spacing="1" xml:space="preserve" >BASE</text>
+<text x="481" y="80" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >New Delhi, India</text>
+<rect x="28" y="97" width="402" height="39" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<rect x="28" y="97" width="2" height="39" rx="1" fill="#F5B94A"/>
+<text x="39" y="110" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#F5B94A" text-anchor="start" letter-spacing="1" xml:space="preserve" >ENGINEERING FOCUS</text>
+<text x="39" y="127" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >Agentic AI / Systems programming</text>
+<rect x="470" y="97" width="402" height="39" rx="4" fill="#0A111E" stroke="#1A2640"/>
+<rect x="470" y="97" width="2" height="39" rx="1" fill="#5EE6A8"/>
+<text x="481" y="110" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="700" fill="#5EE6A8" text-anchor="start" letter-spacing="1" xml:space="preserve" >CURRENT STATION</text>
+<text x="481" y="127" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#E4ECF8" text-anchor="start" letter-spacing="0" xml:space="preserve" >DRDO / ISSA — Winter Intern</text>
+</g>
+<rect x="0.5" y="0.5" width="899" height="150" rx="12" fill="none" stroke="#1A2640"/>
+</svg>
