@@ -85,7 +85,7 @@
 
 <img src="assets/rule-telemetry.svg" width="100%" alt="05 Telemetry — development activity">
 
-<p align="center"><a href="https://github.com/knowmeasGaurav?tab=repositories"><code>PUBLIC REPOSITORIES</code></a> · <a href="https://github.com/knowmeasGaurav#contributions"><code>CONTRIBUTION ACTIVITY</code></a></p>
+<p align="center"><a href="https://github.com/knowmeasGaurav?tab=repositories"><code>PUBLIC REPOSITORIES</code></a> · <a href="https://github.com/knowmeasGaurav#js-contribution-activity"><code>CONTRIBUTION ACTIVITY</code></a></p>
 
 <img src="assets/rule-comms.svg" width="100%" alt="06 Communications — contact">
 
