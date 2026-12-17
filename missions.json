@@ -1,31 +1,47 @@
 {
   "user": "knowmeasGaurav",
   "new_days": 14,
-  "exclude": ["knowmeasGaurav", "SDES"],
+  "exclude": [
+    "knowmeasGaurav",
+    "SDES",
+    "Weather-app"
+  ],
   "manual": [
     {
-      "name": "CampusLink",
-      "log": "Sole frontend dev at an early-stage student startup. Every screen goes through me.",
-      "status": "ACTIVE",
-      "lang": "Flutter"
+      "name": "DRDO Winter Intern",
+      "lang": "ISSA",
+      "log": "Winter internship at the Institute for Systems Studies and Analyses (DRDO).",
+      "status": "IN ORBIT",
+      "priority": 0
     },
     {
-      "name": "Unix shell",
-      "log": "Built from scratch in C++. Bash was taken.",
+      "name": "Mercury",
+      "lang": "C++ · Custom Unix shell",
+      "log": "A custom Unix shell built from scratch in C++.",
       "status": "LAUNCHED",
-      "lang": "C++"
+      "priority": 20
     },
     {
-      "name": "Fitness tracker + AI coach",
-      "log": "Logs every rep. Judges quietly.",
-      "status": "LAUNCHED"
+      "name": "CampusLink",
+      "lang": "Flutter",
+      "log": "Contributed to Flutter frontend development as part of the team at an early-stage student startup.",
+      "status": "MISSION COMPLETE",
+      "priority": 30
+    },
+    {
+      "name": "Jupiter",
+      "lang": "Fitness tracker + AI coach",
+      "log": "Tracks workouts and provides AI-powered fitness coaching.",
+      "status": "LAUNCHED",
+      "priority": 40
     }
   ],
   "repos": {
     "multi-agent-research-assistant": {
       "name": "Multi-agent research assistant",
       "log": "The agents do the reading. You get the answer.",
-      "status": "DEPLOYED"
+      "status": "DEPLOYED",
+      "priority": 10
     }
   }
 }
