@@ -1,12 +1,51 @@
 {
   "experience": [
-    {"id":"M-00","name":"DRDO — ISSA","role":"Winter Intern","log":"Winter internship at the Institute for Systems Studies and Analyses, DRDO.","status":"IN ORBIT"},
-    {"id":"M-03","name":"CampusLink","role":"Frontend Development Intern · Flutter","log":"Contributed to mobile frontend development as part of a team at an early-stage student startup.","status":"MISSION COMPLETE"}
+    {
+      "id": "M-00",
+      "name": "DRDO — ISSA",
+      "role": "Winter Intern",
+      "log": "Winter internship at the Institute for Systems Studies and Analyses, DRDO.",
+      "status": "IN ORBIT"
+    },
+    {
+      "id": "M-03",
+      "name": "CampusLink",
+      "role": "Frontend Development Intern · Flutter",
+      "log": "Contributed to mobile frontend development as part of a team at an early-stage student startup.",
+      "status": "MISSION COMPLETE"
+    }
   ],
   "projects": [
-    {"id":"M-01","name":"Multi-Agent Research Assistant","role":"Python · LangGraph · LangChain · Streamlit","url":"https://github.com/knowmeasGaurav/multi-agent-research-assistant","demo":"https://multiagent-research-assistant-project.streamlit.app/","log":"Five-stage agent pipeline for source discovery, claim cross-checking and structured research reports.","status":"DEPLOYED"},
-    {"id":"M-02","name":"Mercury — Custom Unix Shell","role":"C++ · Systems programming","log":"A custom command-line shell written in C++.","status":"IN DEVELOPMENT"},
-    {"id":"M-04","name":"Jupiter — Fitness Tracker","role":"Fitness tracking · AI coaching","log":"Workout tracking and AI-assisted fitness coaching.","status":"LAUNCHED"},
-    {"id":"LAB-01","name":"Simplified DES","role":"Cryptography · Academic project","url":"https://github.com/knowmeasGaurav/SDES","log":"Educational implementation of S-DES, exploring key scheduling, substitutions and Feistel rounds.","status":"COMPLETE"}
+    {
+      "id": "M-01",
+      "name": "Multi-Agent Research Assistant",
+      "role": "Python · LangGraph · LangChain · Streamlit",
+      "url": "https://github.com/knowmeasGaurav/multi-agent-research-assistant",
+      "demo": "https://multiagent-research-assistant-project.streamlit.app/",
+      "log": "LangGraph-powered multi-agent pipeline for source retrieval, claim verification, synthesis and structured report generation.",
+      "status": "DEPLOYED"
+    },
+    {
+      "id": "M-02",
+      "name": "Mercury — Custom Unix Shell",
+      "role": "C++ · Systems programming",
+      "log": "A custom command-line shell written in C++.",
+      "status": "IN DEVELOPMENT"
+    },
+    {
+      "id": "M-04",
+      "name": "Jupiter — Fitness Tracker",
+      "role": "Fitness tracking · AI coaching",
+      "log": "Workout tracking and AI-assisted fitness coaching.",
+      "status": "IN DEVELOPMENT"
+    },
+    {
+      "id": "LAB-01",
+      "name": "Simplified DES",
+      "role": "Cryptography · Academic project",
+      "url": "https://github.com/knowmeasGaurav/SDES",
+      "log": "Educational implementation of S-DES, exploring key scheduling, substitutions and Feistel rounds.",
+      "status": "COMPLETE"
+    }
   ]
 }

@@ -3,11 +3,9 @@
 
 <img src="assets/header.svg" width="100%" alt="Gaurav Gupta — software engineering student focused on agentic AI. Animated mission control and orbital view.">
 
-**B.Tech student in Networking & Security (2024–2028) · New Delhi, India**
+<img src="assets/briefing.svg" width="100%" alt="Current briefing: B.Tech Networking &amp; Security (2024–2028), New Delhi, Agentic AI and systems programming, DRDO ISSA Winter Intern.">
 
-I build software with a focus on AI agents, multi-agent workflows and systems programming. Currently a winter intern at DRDO's Institute for Systems Studies and Analyses (ISSA).
-
-[LinkedIn](https://www.linkedin.com/in/gauravgupta04-/) · [Email](mailto:gaurav56gupta69@gmail.com) · [Research assistant demo](https://multiagent-research-assistant-project.streamlit.app/)
+<p align="center"><a href="https://www.linkedin.com/in/gauravgupta04-/"><code>LINKEDIN</code></a> · <a href="mailto:gaurav56gupta69@gmail.com"><code>EMAIL</code></a> · <a href="https://multiagent-research-assistant-project.streamlit.app/"><code>RESEARCH DEMO</code></a></p>
 
 <img src="assets/rule-missions.svg" width="100%" alt="01 Mission log — professional experience">
 
@@ -47,7 +45,7 @@ I build software with a focus on AI agents, multi-agent workflows and systems pr
   <tr>
     <td><code>M-01</code></td>
     <td><a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant"><b>Multi-Agent Research Assistant</b></a><br><sub>Python · LangGraph · LangChain · Streamlit</sub></td>
-    <td>Five-stage agent pipeline for source discovery, claim cross-checking and structured research reports.<br><a href="https://multiagent-research-assistant-project.streamlit.app/">Live demo</a></td>
+    <td>LangGraph-powered multi-agent pipeline for source retrieval, claim verification, synthesis and structured report generation.<br><a href="https://multiagent-research-assistant-project.streamlit.app/">Live demo</a></td>
     <td align="right"><code>DEPLOYED</code></td>
   </tr>
   <tr>
@@ -60,7 +58,7 @@ I build software with a focus on AI agents, multi-agent workflows and systems pr
     <td><code>M-04</code></td>
     <td><b>Jupiter — Fitness Tracker</b><br><sub>Fitness tracking · AI coaching</sub></td>
     <td>Workout tracking and AI-assisted fitness coaching.</td>
-    <td align="right"><code>LAUNCHED</code></td>
+    <td align="right"><code>IN DEVELOPMENT</code></td>
   </tr>
   <tr>
     <td><code>LAB-01</code></td>
@@ -73,29 +71,26 @@ I build software with a focus on AI agents, multi-agent workflows and systems pr
 
 <img src="assets/rule-systems.svg" width="100%" alt="03 Flight systems — research agent architecture">
 
-<img src="assets/flight-systems.svg" width="100%" alt="Research assistant: topic to orchestrator, search, verification, synthesis, formatting and final report; agents use shared LangGraph state.">
+<img src="assets/flight-systems.svg" width="100%" alt="Animated simulation of a five-agent research pipeline: orchestration, search, verification, synthesis and formatting, with shared LangGraph state.">
 
-The research assistant divides a topic into questions, gathers sources, checks claims and assembles a report. Its five agents exchange structured information using a shared LangGraph state. The application supports a Streamlit interface and a CLI.
+<img src="assets/mission-note.svg" width="100%" alt="Mission note: LangGraph-powered five-agent pipeline for research planning, source retrieval, verification, synthesis and reporting. Shared state, Streamlit and CLI.">
 
-[Source code](https://github.com/knowmeasGaurav/multi-agent-research-assistant) · [Architecture documentation](https://github.com/knowmeasGaurav/multi-agent-research-assistant/blob/main/docs/ProjectArchitecture.md) · [Live demo](https://multiagent-research-assistant-project.streamlit.app/)
+<p align="center"><a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant"><code>SOURCE CODE</code></a> · <a href="https://github.com/knowmeasGaurav/multi-agent-research-assistant/blob/main/docs/ProjectArchitecture.md"><code>ARCHITECTURE</code></a> · <a href="https://multiagent-research-assistant-project.streamlit.app/"><code>LIVE DEMO</code></a></p>
 
 <img src="assets/rule-payload.svg" width="100%" alt="04 Payload — technical skills">
 
 <img src="assets/payload.svg" width="100%" alt="Python, LangGraph, C/C++, Dart and Flutter">
 
-**AI engineering:** Python, LangGraph, LangChain, LLM APIs  
-**Systems programming:** C/C++  
-**Application development:** Dart, Flutter  
-**Research tooling:** Streamlit, Gemini API, Tavily
+<img src="assets/loadout.svg" width="100%" alt="Technical loadout: Python, LangGraph, LangChain, LLM APIs, C/C++, Dart, Flutter, Streamlit, Gemini API and Tavily.">
 
 <img src="assets/rule-telemetry.svg" width="100%" alt="05 Telemetry — development activity">
 
-[Public repositories](https://github.com/knowmeasGaurav?tab=repositories) · [GitHub contribution activity](https://github.com/knowmeasGaurav#contributions)
+<p align="center"><a href="https://github.com/knowmeasGaurav?tab=repositories"><code>PUBLIC REPOSITORIES</code></a> · <a href="https://github.com/knowmeasGaurav#contributions"><code>CONTRIBUTION ACTIVITY</code></a></p>
 
 <img src="assets/rule-comms.svg" width="100%" alt="06 Communications — contact">
 
-Open to software engineering and AI engineering internships, technical collaborations and research-oriented projects.
+<p align="center"><code>CHANNEL OPEN</code> · Software &amp; AI engineering internships · Technical collaborations</p>
 
-[LinkedIn](https://www.linkedin.com/in/gauravgupta04-/) · [Email](mailto:gaurav56gupta69@gmail.com)
+<p align="center"><a href="https://www.linkedin.com/in/gauravgupta04-/"><code>LINKEDIN</code></a> · <a href="mailto:gaurav56gupta69@gmail.com"><code>EMAIL</code></a></p>
 
 <img src="assets/footer.svg" width="100%" alt="End of transmission">
