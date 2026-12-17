@@ -200,7 +200,7 @@ def header():
         '<animateTransform attributeName="transform" type="translate" from="0 0" to="400 0" dur="0.9s" begin="0.3s" fill="freeze"/></line>'
     )
     b.append(
-        text(40, 182, "SOFTWARE ENGINEER  ·  AGENTIC AI", 12, AMBER, 600, ls=2.2,
+        text(40, 182, "SOFTWARE ENGINEERING  ·  AGENTIC AI", 12, AMBER, 600, ls=2.2,
              extra='opacity="0"').replace(
             "</text>", '<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1s" fill="freeze"/></text>')
     )
@@ -211,11 +211,11 @@ def header():
 
     # boot log
     log = [
-        ("uplink", "established", "OK", GREEN),
+        ("focus", "AI agents", "ONLINE", GREEN),
         ("station", "DRDO / ISSA", "IN ORBIT", AMBER),
         ("past mission", "CampusLink", "COMPLETE", GREEN),
-        ("frontend crew", "team-based", "OK", GREEN),
-        ("cleared to ship", "always", "GO", BLUE),
+        ("degree", "B.Tech 2028", "IN PROGRESS", BLUE),
+        ("lab", "software systems", "GO", BLUE),
     ]
     for i, (key, val, tag, color) in enumerate(log):
         y = 230 + i * 24
@@ -309,12 +309,10 @@ def header():
     # telemetry ticker
     b.append(f'<rect y="376" width="{W}" height="44" fill="{PANEL}"/><line x1="0" y1="376" x2="{W}" y2="376" stroke="{EDGE}"/>')
     segs = [
-        ("STATUS", "NOMINAL", GREEN),
         ("ACTIVE MISSION", "DRDO / ISSA", AMBER),
         ("PAYLOAD", "PYTHON · LANGGRAPH · C/C++ · DART · FLUTTER", TEXT),
-        ("LAST DEPLOY", "MULTI-AGENT RESEARCH ASSISTANT", GREEN),
+        ("FEATURED", "MULTI-AGENT RESEARCH ASSISTANT", GREEN),
         ("CAMPUSLINK", "MISSION COMPLETE", GREEN),
-        ("LAUNCH WINDOW", "OPEN", BLUE),
     ]
     one, n = "", 0
     for label, val, color in segs:
@@ -337,9 +335,9 @@ def header():
 
     return svg(
         W, H,
-        "Gaurav. Software engineer, agentic AI.",
-        "Animated mission-control console. DRDO / ISSA is in orbit, CampusLink is complete, and frontend work "
-        "was team-based. The orbital view tracks DRDO, a multi-agent research assistant, Mercury, CampusLink "
+        "Gaurav. Software engineering student, agentic AI.",
+        "Animated mission-control console. DRDO / ISSA is in orbit, CampusLink is complete. "
+        "The orbital view tracks DRDO, a multi-agent research assistant, Mercury, CampusLink "
         "and Jupiter. The telemetry ticker lists Python, LangGraph, C/C++, Dart and Flutter.",
         "\n".join(b), "\n".join(defs),
     )
@@ -373,127 +371,75 @@ def rule(num, title, sub):
 
 
 def flight():
-    W, H, T, B = 900, 340, 7, 1.8
-    defs = [GLOW, f'<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="{EDGE}"/></pattern>']
-    for name, c in [("amber", AMBER), ("blue", BLUE), ("green", GREEN)]:
-        defs.append(
-            f'<marker id="m{name}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
-            f'<path d="M0,0 L10,5 L0,10 z" fill="{c}" fill-opacity=".7"/></marker>'
-        )
-    b = [f'<rect width="{W}" height="{H}" fill="url(#grid)"/>']
-    b.append(text(30, 34, "SCHEMATIC  //  FLUTTER APP, BLOC PATTERN", 10, DIM, ls=2))
-    b.append(text(870, 34, "one direction. no surprises.", 11, TEXT, anchor="end"))
-    b.append(f'<line x1="30" y1="50" x2="870" y2="50" stroke="{EDGE}"/>')
+    W, H = 900, 348
+    cycle = 10
+    defs = GLOW + f'<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="{EDGE}"/></pattern>'
+    # All repeating signals share the same clock. No JavaScript or external assets.
+    def anim(attr, values, times, discrete=False):
+        return (f'<animate attributeName="{attr}" values="{values}" keyTimes="{times}" '
+                f'dur="{cycle}s" repeatCount="indefinite"' + (' calcMode="discrete"' if discrete else '') + '/>')
 
-    def node(x, y, w, h, title, sub, note, color, delay, small=False):
-        ts, ss = (11, 9.5) if small else (14, 11)
-        ty, sy = (y + 21, y + 37) if small else (y + 32, y + 52)
-        inner = (
-            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{PANEL}" stroke="{EDGE}"/>'
-            f'<rect x="{x}" y="{y + 10}" width="2.5" height="{h - 20}" fill="{color}"/>'
-            + text(x + 16, ty, title, ts, TEXT, 700, ls=2)
-            + text(x + 16, sy, sub, ss, DIM)
-            + (text(x + 16, y + 70, note, 10, MUTE) if note else "")
-        )
-        return (
-            f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="{delay}s" fill="freeze"/>{inner}</g>'
-        )
+    def window(start, end, peak=1):
+        # Fade in and out during one stage of the demonstration.
+        return anim('opacity', f'0;0;{peak};{peak};0;0',
+                    ';'.join(f'{t/cycle:g}' for t in (0,start,start+.18,end-.18,end,cycle)))
 
-    def flash(x, y, w, h, color, a, z):
-        return (
-            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{color}" fill-opacity=".07" '
-            f'stroke="{color}" stroke-width="1.5" opacity="0">'
-            f'<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;{a};{a + 0.01:.2f};{z};1" '
-            f'dur="{T}s" begin="{B}s" repeatCount="indefinite"/></rect>'
-        )
-
-    def packet(path, color, a, z, reverse=False):
-        kp = "1;1;0;0" if reverse else "0;0;1;1"
-        timing = f'dur="{T}s" begin="{B}s" repeatCount="indefinite"'
-        return (
-            f'<g opacity="0"><animateMotion path="{path}" {timing} calcMode="linear" keyPoints="{kp}" keyTimes="0;{a};{z};1"/>'
-            f'<animate attributeName="opacity" values="0;1;0" keyTimes="0;{a};{z}" calcMode="discrete" {timing}/>'
-            f'<circle r="7" fill="{color}" opacity=".2"/><circle r="3.2" fill="{color}" filter="url(#glow)"/></g>'
-        )
-
-    ui, bloc, repo = (40, 110, 200, 84), (350, 110, 200, 84), (660, 110, 200, 84)
-    api, cache = (620, 252, 110, 48), (750, 252, 110, 48)
-
-    e1 = "M240,132 L350,132"
-    e2 = "M350,172 L240,172"
-    e3 = "M550,132 L660,132"
-    e4 = "M660,172 L550,172"
-    e5 = "M720,194 C720,224 675,222 675,252"
-    e6 = "M800,194 C800,224 805,222 805,252"
-
-    edges = [
-        (e1, AMBER, "amber", "add(Event)", 295, 122, False),
-        (e2, GREEN, "green", "emit(State)", 295, 190, False),
-        (e3, BLUE, "blue", "fetch()", 605, 122, False),
-        (e4, BLUE, "blue", "data", 605, 190, False),
-        (e5, BLUE, "blue", "", 0, 0, True),
-        (e6, BLUE, "blue", "", 0, 0, True),
-    ]
-    eg = []
-    for path, color, m, label, lx, ly, both in edges:
-        start = f' marker-start="url(#m{m})"' if both else ""
-        eg.append(f'<path d="{path}" fill="none" stroke="{color}" stroke-opacity=".45" stroke-width="1.4" marker-end="url(#m{m})"{start}/>')
-        if label:
-            eg.append(text(lx, ly, label, 10.5, color, anchor="middle"))
-    b.append(
-        '<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".6s" begin="1.1s" fill="freeze"/>'
-        + "".join(eg) + "</g>"
-    )
-
-    b.append(node(*ui, "UI", "widgets · screens", "BlocBuilder / BlocListener", AMBER, 0.2))
-    b.append(node(*bloc, "BLOC", "events in. states out.", "Stream<State>", VIOLET, 0.45))
-    b.append(node(*repo, "REPOSITORY", "one source of truth", "hides where data lives", BLUE, 0.7))
-    b.append(node(*api, "REMOTE API", "REST / JSON", "", BLUE, 0.9, small=True))
-    b.append(node(*cache, "LOCAL CACHE", "offline reads", "", BLUE, 0.95, small=True))
-
-    # the loop: tap, event, fetch, fan out, come back, emit state, rebuild
-    b.append(
-        f'<circle cx="222" cy="152" r="2" fill="none" stroke="{AMBER}" stroke-width="1.5" opacity="0">'
-        f'<animate attributeName="r" values="2;2;14;14" keyTimes="0;0.01;0.08;1" dur="{T}s" begin="{B}s" repeatCount="indefinite"/>'
-        f'<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.01;0.02;0.08;1" dur="{T}s" begin="{B}s" repeatCount="indefinite"/></circle>'
-    )
-    b.append(packet(e1, AMBER, 0.03, 0.15))
-    b.append(flash(*bloc, VIOLET, 0.15, 0.24))
-    b.append(packet(e3, BLUE, 0.17, 0.28))
-    b.append(flash(*repo, BLUE, 0.28, 0.36))
-    b.append(packet(e5, BLUE, 0.29, 0.37))
-    b.append(packet(e6, BLUE, 0.29, 0.37))
-    b.append(flash(*api, BLUE, 0.37, 0.43))
-    b.append(flash(*cache, BLUE, 0.37, 0.43))
-    b.append(packet(e5, BLUE, 0.40, 0.48, reverse=True))
-    b.append(packet(e6, BLUE, 0.40, 0.48, reverse=True))
-    b.append(packet(e4, BLUE, 0.49, 0.60))
-    b.append(flash(*bloc, VIOLET, 0.60, 0.68))
-    b.append(packet(e2, GREEN, 0.62, 0.74))
-    b.append(flash(*ui, GREEN, 0.74, 0.86))
-    b.append(
-        text(140, 100, "rebuild()", 10.5, GREEN, 700, anchor="middle", extra='opacity="0"').replace(
-            "</text>",
-            f'<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.74;0.9" calcMode="discrete" '
-            f'dur="{T}s" begin="{B}s" repeatCount="indefinite"/></text>')
-    )
-
-    # legend
-    for i, (label, color) in enumerate([("event", AMBER), ("data", BLUE), ("state", GREEN)]):
-        y = 244 + i * 22
-        b.append(f'<circle cx="46" cy="{y - 4}" r="3.2" fill="{color}" filter="url(#glow)"/>')
-        b.append(text(60, y, label, 10.5, DIM))
-
-    b.append(text(450, 326, "the ui only reads state. only the bloc writes it. that's the whole trick.", 10.5, MUTE, anchor="middle"))
-
-    return svg(
-        W, H,
-        "Flight systems: how I wire a Flutter app",
-        "Animated schematic of a Flutter app using the BLoC pattern. A tap in the UI sends an event to the "
-        "BLoC, the BLoC fetches from a repository, the repository reads from a remote API and a local cache, "
-        "data flows back, the BLoC emits a new state and the UI rebuilds.",
-        "\n".join(b), "\n".join(defs),
-    )
+    b = [f'<rect width="{W}" height="{H}" fill="url(#grid)"/>',
+         text(30, 30, 'SCHEMATIC  //  MULTI-AGENT RESEARCH', 11, DIM, 600, ls=1.3),
+         f'<circle cx="684" cy="26" r="3" fill="{GREEN}" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>',
+         text(870, 30, 'PIPELINE SIMULATION', 11, GREEN, 600, anchor='end', ls=1),
+         f'<line x1="30" y1="46" x2="870" y2="46" stroke="{EDGE}"/>',
+         text(30, 69, 'INPUT: RESEARCH TOPIC', 11, AMBER, 600),
+         text(870, 69, 'OUTPUT: STRUCTURED REPORT', 11, GREEN, 600, anchor='end'),
+         f'<rect x="30" y="224" width="840" height="72" rx="8" fill="{PANEL}" stroke="{EDGE}"/>',
+         text(46, 244, 'SHARED STATE  //  RESEARCHSTATE', 12, GREEN, 700, ls=1)]
+    nodes = [('01','ORCHESTRATE','Plan questions','PLANNING',AMBER),
+             ('02','SEARCH','Gather sources','RETRIEVING',BLUE),
+             ('03','VERIFY','Check claims','VERIFYING',CYAN),
+             ('04','SYNTHESIZE','Draft findings','SYNTHESIZING',VIOLET),
+             ('05','FORMAT','Build report','FORMATTING',GREEN)]
+    # The topic is present first; subsequent fields illuminate as each agent writes state.
+    for i, (field, color) in enumerate([('TOPIC',AMBER),('PLAN',AMBER),('RAW SOURCES',BLUE),('VERIFIED CLAIMS',CYAN),('DRAFT',VIOLET),('FINAL REPORT',GREEN)]):
+        x = 46 + i*136
+        t = .25 if i == 0 else 1.8+(i-1)*1.5
+        times = f'0;{t/cycle:g};{(t+.22)/cycle:g};.94;1'
+        b.extend([f'<rect x="{x}" y="254" width="128" height="29" rx="4" fill="{BG}" stroke="{EDGE}"/>',
+                  f'<rect x="{x}" y="254" width="128" height="29" rx="4" fill="{color}" opacity="0">{anim("opacity","0;0;.13;.13;0",times)}</rect>',
+                  f'<circle cx="{x+9}" cy="268" r="2.6" fill="{color}" opacity=".3">{anim("opacity",".3;.3;1;1;.3",times)}</circle>',
+                  text(x+17,272,field,9.1,TEXT,600)])
+    for i, (num,title,sub,status,color) in enumerate(nodes):
+        x = 30+i*172
+        start = .45+i*1.5
+        end = start+1.35
+        # Stable cards with a short recurring active pulse and local progress meter.
+        b.extend([f'<rect x="{x}" y="84" width="152" height="108" rx="7" fill="{PANEL}" stroke="{EDGE}"/>',
+                  f'<rect x="{x+1}" y="85" width="150" height="106" rx="6" fill="{color}" opacity="0">{window(start,end,.065)}</rect>',
+                  f'<rect x="{x+1}" y="85" width="150" height="106" rx="6" fill="none" stroke="{color}" opacity="0">{window(start,end,.9)}</rect>',
+                  f'<rect x="{x+4}" y="85" width="144" height="2" fill="{color}" opacity=".7"/>',
+                  text(x+12,104,'AGENT-'+num,10,color,600),
+                  f'<circle cx="{x+138}" cy="101" r="3" fill="{color}" opacity=".25"/>',
+                  f'<circle cx="{x+138}" cy="101" r="3" fill="{color}" opacity="0" filter="url(#glow)">{window(start,end)}</circle>',
+                  text(x+12,130,title,13,TEXT,700), text(x+12,148,sub,11,DIM),
+                  text(x+12,168,status,9,color,600,extra=f'opacity=".7"'),
+                  f'<rect x="{x+12}" y="178" width="128" height="3" rx="1.5" fill="{EDGE}"/>',
+                  f'<rect x="{x+12}" y="178" width="0" height="3" rx="1.5" fill="{color}">'+anim('width','0;0;128;128;0',f'0;{start/cycle:g};{end/cycle:g};.94;1')+'</rect>',
+                  f'<path d="M{x+76} 192 V224" fill="none" stroke="{color}" stroke-opacity=".45" stroke-dasharray="3 4"/>',
+                  f'<circle cx="{x+76}" cy="192" r="3" fill="{color}" opacity="0" filter="url(#glow)">'+
+                  anim('cy','192;192;224;224;224',f'0;{(end-.35)/cycle:g};{end/cycle:g};.94;1')+window(end-.40,end+.12)+'</circle>'])
+        if i < 4:
+            a, z = x+154, x+170
+            b.extend([f'<path d="M{a} 136 H{z-2} l-4 -4 m4 4 l-4 4" stroke="{DIM}" fill="none"/>',
+                      f'<circle cx="{a}" cy="136" r="3" fill="{color}" opacity="0" filter="url(#glow)">'+
+                      anim('cx',f'{a};{a};{z};{z};{z}',f'0;{(end-.12)/cycle:g};{(end+.18)/cycle:g};.94;1')+window(end-.18,end+.28)+'</circle>'])
+    # Status footer: a single progress bar and report-ready indicator after the last stage.
+    b.extend([text(30,316,'CYCLE PROGRESS',10,DIM,600,ls=1),
+              f'<rect x="150" y="307" width="420" height="8" rx="4" fill="{EDGE}"/>',
+              f'<rect x="150" y="307" width="0" height="8" rx="4" fill="{GREEN}">'+anim('width','0;0;420;420;0','0;.045;.78;.94;1')+'</rect>',
+              text(870,316,'REPORT READY',10,GREEN,700,anchor='end',ls=1,extra='opacity="0"') .replace('</text>',window(7.8,9.8)+'</text>'),
+              text(870,316,'PROCESSING...',10,DIM,600,anchor='end',ls=1,extra='opacity="1"').replace('</text>',anim('opacity','1;1;0;0;1','0;.78;.80;.98;1')+'</text>'),
+              text(30,335,'ILLUSTRATIVE EXECUTION  /  SEQUENTIAL AGENTS + SHARED STATE',9,MUTE,ls=.65)])
+    return svg(W,H,'Research assistant architecture — animated pipeline',
+               'Illustrative ten-second looping sequence: five agents process a topic, pass signals, update shared LangGraph state, and produce a structured report. Not live execution.', '\n'.join(b),defs)
 
 
 # ---------------------------------------------------------------- payload
@@ -515,11 +461,11 @@ def payload():
         f'<line x1="46" y1="194" x2="854" y2="194" stroke="{FAINT}" stroke-dasharray="3 6"/>',
     ]
     mods = [
-        ("MOD-01", "PYTHON", "agents and AI", "PRIMARY", GREEN, 200),
-        ("MOD-02", "LANGGRAPH", "agent workflows", "ONLINE", VIOLET, 160),
+        ("MOD-01", "PYTHON", "agents and AI", "PRIMARY", GREEN, 190),
+        ("MOD-02", "LANGGRAPH", "agent workflows", "ONLINE", VIOLET, 165),
         ("MOD-03", "C/C++", "systems & shell", "ONLINE", AMBER, 132),
-        ("MOD-04", "DART", "app logic", "ONLINE", CYAN, 132),
-        ("MOD-05", "FLUTTER", "mobile UI", "ONLINE", BLUE, 136),
+        ("MOD-04", "DART", "app logic", "ONLINE", CYAN, 115),
+        ("MOD-05", "FLUTTER", "mobile UI", "ONLINE", BLUE, 138),
     ]
     x = 46
     for i, (mid, name, role, status, color, w) in enumerate(mods):
@@ -603,10 +549,12 @@ def main():
     OUT.mkdir(exist_ok=True)
     files = {
         "header.svg": header(),
-        "rule-missions.svg": rule("01", "MISSION LOG", "in orbit & completed"),
-        "rule-systems.svg": rule("02", "FLIGHT SYSTEMS", "how I wire a flutter app"),
-        "rule-payload.svg": rule("03", "PAYLOAD", "what goes up with me"),
-        "rule-comms.svg": rule("04", "COMMS", "channel open"),
+        "rule-missions.svg": rule("01", "MISSION LOG", "professional experience"),
+        "rule-projects.svg": rule("02", "ENGINEERING LAB", "selected projects"),
+        "rule-systems.svg": rule("03", "FLIGHT SYSTEMS", "agent architecture"),
+        "rule-payload.svg": rule("04", "PAYLOAD", "technical skills"),
+        "rule-telemetry.svg": rule("05", "TELEMETRY", "development activity"),
+        "rule-comms.svg": rule("06", "COMMUNICATIONS", "channel open"),
         "flight-systems.svg": flight(),
         "payload.svg": payload(),
         "footer.svg": footer(),
