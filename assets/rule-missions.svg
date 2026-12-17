@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-labelledby="t d">
 <title id="t">01 MISSION LOG</title>
-<desc id="d">in orbit &amp; completed</desc>
+<desc id="d">professional experience</desc>
 <defs>
 <clipPath id="frame"><rect width="900" height="56" rx="12"/></clipPath>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -10,8 +10,8 @@
 <text x="22" y="33" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#F5B94A" text-anchor="start" letter-spacing="1" xml:space="preserve" >01</text>
 <text x="46" y="33" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#26344F" text-anchor="start" letter-spacing="0" xml:space="preserve" >//</text>
 <text x="70" y="33" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#E4ECF8" text-anchor="start" letter-spacing="3" xml:space="preserve" >MISSION LOG</text>
-<text x="880" y="33" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6B7C99" text-anchor="end" letter-spacing="0" xml:space="preserve" >in orbit &amp; completed</text>
-<line x1="207" y1="28" x2="728" y2="28" stroke="#26344F"/>
+<text x="880" y="33" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6B7C99" text-anchor="end" letter-spacing="0" xml:space="preserve" >professional experience</text>
+<line x1="207" y1="28" x2="708" y2="28" stroke="#26344F"/>
 <line x1="206" y1="25" x2="206" y2="31" stroke="#26344F"/>
 <line x1="230" y1="25" x2="230" y2="31" stroke="#26344F"/>
 <line x1="254" y1="25" x2="254" y2="31" stroke="#26344F"/>
@@ -33,8 +33,7 @@
 <line x1="638" y1="25" x2="638" y2="31" stroke="#26344F"/>
 <line x1="662" y1="25" x2="662" y2="31" stroke="#26344F"/>
 <line x1="686" y1="25" x2="686" y2="31" stroke="#26344F"/>
-<line x1="710" y1="25" x2="710" y2="31" stroke="#26344F"/>
-<circle cx="207" cy="28" r="2.6" fill="#7AA2FF" filter="url(#glow)"><animate attributeName="cx" from="207" to="728" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="207" cy="28" r="2.6" fill="#7AA2FF" filter="url(#glow)"><animate attributeName="cx" from="207" to="708" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.2s" repeatCount="indefinite"/></circle>
 </g>
 <rect x="0.5" y="0.5" width="899" height="55" rx="12" fill="none" stroke="#1A2640"/>
 </svg>
