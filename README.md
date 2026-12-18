@@ -5,6 +5,12 @@
 
 <img src="assets/briefing.svg" width="100%" alt="Current briefing: B.Tech Networking &amp; Security (2024–2028), New Delhi, Agentic AI and systems programming, DRDO ISSA Winter Intern.">
 
+<p align="center">
+  <a href="https://knowmeasgaurav.netlify.app/">
+    <code>🪐 EXPLORE SOL PORTFOLIO ↗</code>
+  </a>
+</p>
+
 <p align="center"><a href="https://www.linkedin.com/in/gauravgupta04-/"><code>LINKEDIN</code></a> · <a href="mailto:gaurav56gupta69@gmail.com"><code>EMAIL</code></a> · <a href="https://multiagent-research-assistant-project.streamlit.app/"><code>RESEARCH DEMO</code></a></p>
 
 <img src="assets/rule-missions.svg" width="100%" alt="01 Mission log — professional experience">
